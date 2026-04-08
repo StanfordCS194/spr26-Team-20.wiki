@@ -1,12 +1,12 @@
 Welcome to the spr26-Team-20 wiki!
 
-Our project, **printimate** will be a physical product that adds a real-world element to digital connections, by printing out messages in the real world.
+Our project, **printimate**, will be a physical product that adds a real-world element to digital connections, by printing out messages in the real world.
 
 # Team Logo
 TODO
 
 # Team Theme Music
-(My Printer is Great at Printing Things)[https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2], by The Very Nice Interesting Singer Man
+(My Printer is Great for Printing Things)[https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2], by The Very Nice Interesting Singer Man
 
 # Team Members
 Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses
@@ -18,4 +18,4 @@ Braedan | bshigley@stanford.edu |  Android/mobile engineering, backend, full-sta
 Carlos | TODO | Microcontroller, firmware | Not strongly tied to opinions  | Everything | Does not do well in chaotic environments, Programming
 
 # Links
-* Slack: TODO
+* Slack: (waiting for channel to be created)
