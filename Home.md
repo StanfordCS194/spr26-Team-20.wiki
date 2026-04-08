@@ -5,6 +5,6 @@ Member | Skills | Personal Traits | Desired Growth | Weaknesses
 Jose | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
 Amelia | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, Interpersonal communication
 Luke McFall | UI/UX design, backend engineer, graphic designer | Loves to make video games and build interfaces | Team project management | Firmware and hardware
-Felipe Groff | AI/Machine Learning, Data analysis | Have fun coding sometimes | Frontend | Terrible memory and crumble under lack of structure
+Felipe Groff | AI/Machine Learning, Data analysis | Have fun coding sometimes | Frontend | Terrible memory and crumbles under lack of structure
 Mike | Dynamics, Machining, Sales voice | Mediator, Delegator, Fun, Divergent Thinker | Management | Ideas require peer approval, short term memory
 Carlos | Microcontroller, firmware | Strong opinions, Organized, Critical, Convergent thinker | Everything | Does not do well in chaotic environments, Programming
