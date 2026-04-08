@@ -1,0 +1,1 @@
+This is a page for the "getting started" assignment. There is nothing interesting here.
