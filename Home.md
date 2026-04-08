@@ -6,7 +6,7 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 TODO
 
 # Team Theme Music
-(My Printer is Great for Printing Things)[https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2], by The Very Nice Interesting Singer Man
+[My Printer is Great for Printing Things](https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2), by The Very Nice Interesting Singer Man
 
 # Team Members
 Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses
