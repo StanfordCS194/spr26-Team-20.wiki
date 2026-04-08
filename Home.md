@@ -3,7 +3,7 @@ Welcome to the spr26-Team-20 wiki!
 Our project, **printimate**, will be a physical product that adds a real-world element to digital connections, by printing out messages in the real world.
 
 # Team Logo
-![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/logo.svg =100x100)
+<img src="https://github.com/StanfordCS194/spr26-Team-20/blob/main/logo.svg" width="48">
 
 # Team Theme Music
 [My Printer is Great for Printing Things](https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2), by The Very Nice Interesting Singer Man
