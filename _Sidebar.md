@@ -3,4 +3,4 @@ Links to our "Getting Started" Pages:
 * [Luke](https://github.com/StanfordCS194/spr26-Team-20/wiki/Luke's-Page)
 * [Braedan](https://github.com/StanfordCS194/spr26-Team-20/wiki/Braedan)
 * TODO
-* TODO
+* [Carlos](https://github.com/StanfordCS194/spr26-Team-20/wiki/Carlos'-Page)
