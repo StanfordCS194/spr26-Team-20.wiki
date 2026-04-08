@@ -15,7 +15,7 @@ Niklas Vainio ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/te
 Luke McFall ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/team_headshots/luke.png)| lmcfall@stanford.edu | UI/UX design, backend engineer, graphic designer | Loves to make video games and build interfaces | Team project management | Firmware and hardware
 Felipe Groff | TODO | AI/Machine Learning, Data analysis | Have fun coding sometimes | Frontend | Terrible memory and crumbles under lack of structure
 Braedan | bshigley@stanford.edu |  Android/mobile engineering, backend, full-stack, computational biology | Loves EDM music and building things at the intersection of tech and medicine | Everything | Bad memory
-Carlos | TODO | Microcontroller, firmware | Not strongly tied to opinions  | Everything | Does not do well in chaotic environments, Programming
+Carlos ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/team_headshots/carlos.jpeg) | carloshz@stanford.edu | Microcontroller, firmware | Not strongly tied to opinions  | Everything | Does not do well in chaotic environments, Programming
 
 # Links
 * Slack: (waiting for channel to be created)
