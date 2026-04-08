@@ -6,7 +6,7 @@ Our project, **printimate** will be a physical product that adds a real-world el
 TODO
 
 # Team Theme Music
-[My Printer is Great at Printing Things](https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2), by The Very Nice Interesting Singer Man
+(My Printer is Great at Printing Things)[https://open.spotify.com/track/0COEZo1IBhip2cxM23g6L2], by The Very Nice Interesting Singer Man
 
 # Team Members
 Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses
@@ -14,7 +14,7 @@ Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses
 Niklas Vainio | niklasv@stanford.edu | Microcontrollers, some UI/Web dev, backend | Likes projects with a physical/hardware component  | Teamwork, planning a large project | Design skills, working in a chaotic environment
 Luke McFall | TODO | UI/UX design, backend engineer, graphic designer | Loves to make video games and build interfaces | Team project management | Firmware and hardware
 Felipe Groff | TODO | AI/Machine Learning, Data analysis | Have fun coding sometimes | Frontend | Terrible memory and crumbles under lack of structure
-Braedan (TODO) | TODO |  Android/mobile engineering, backend, full-stack, computational biology | Loves EDM music and building things at the intersection of tech and medicine | Everything | Bad memory
+Braedan | bshigley@stanford.edu |  Android/mobile engineering, backend, full-stack, computational biology | Loves EDM music and building things at the intersection of tech and medicine | Everything | Bad memory
 Carlos | TODO | Microcontroller, firmware | Not strongly tied to opinions  | Everything | Does not do well in chaotic environments, Programming
 
 # Links
