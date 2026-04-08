@@ -4,6 +4,7 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 
 # Team Logo
 <img src="https://github.com/StanfordCS194/spr26-Team-20/blob/main/logo.svg" width="300">
+
 (potentially subject to change!)
 
 # Team Theme Music
