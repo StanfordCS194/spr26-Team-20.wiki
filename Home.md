@@ -15,7 +15,7 @@ Member | Email | Skills | Personal Traits | Desired Growth | Weaknesses
 --- | --- | --- | --- | --- | ---
 Niklas Vainio ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/team_headshots/niklas.png) | niklasv@stanford.edu | Microcontrollers, some UI/Web dev, backend | Likes projects with a physical/hardware component  | Teamwork, planning a large project | Design skills, working in a chaotic environment
 Luke McFall ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/team_headshots/luke.png)| lmcfall@stanford.edu | UI/UX design, backend engineer, graphic designer | Loves to make video games and build interfaces | Team project management | Firmware and hardware
-Felipe Groff | TODO | AI/Machine Learning, Data analysis | Have fun coding sometimes | Frontend | Terrible memory and crumbles under lack of structure
+Felipe Groff | mbgroff@stanford.edu | AI/Machine Learning, Data analysis | Have fun coding sometimes | Frontend | Terrible memory and crumbles under lack of structure
 Braedan | bshigley@stanford.edu |  Android/mobile engineering, backend, full-stack, computational biology | Loves EDM music and building things at the intersection of tech and medicine | Everything | Bad memory
 Carlos ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/team_headshots/carlos.jpeg) | carloshz@stanford.edu | Microcontroller, firmware | Not strongly tied to opinions  | Everything | Does not do well in chaotic environments, Programming
 
