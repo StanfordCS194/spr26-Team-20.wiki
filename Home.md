@@ -3,7 +3,9 @@ Welcome to the spr26-Team-20 wiki!
 Our project, **printimate**, will be a physical product that adds a real-world element to digital connections, by printing out messages in the real world.
 
 # Project Assignments
-View our Product Requirements Document (PRD) [here](https://docs.google.com/document/d/1abcJ5cov9I65Eq6KA6SoiPtTqx5nRXXFQMGtPAG2Dus/edit?usp=sharing)
+* View our Customer Discovery Summary [here](https://docs.google.com/document/d/19q8xZSPzy4ln_wAYknHT_6mT19C0axjWCRGPi0Knc1g/edit?usp=sharing)
+* View our Product Requirements Document (PRD) [here](https://docs.google.com/document/d/1abcJ5cov9I65Eq6KA6SoiPtTqx5nRXXFQMGtPAG2Dus/edit?usp=sharing)
+**(PRD was last updated on 4/22 after the customer discovery survey)**
 
 # Team Logo
 <img src="https://github.com/StanfordCS194/spr26-Team-20/blob/main/logo.svg" width="300">
