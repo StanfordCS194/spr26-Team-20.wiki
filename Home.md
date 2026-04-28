@@ -25,4 +25,5 @@ Braedan | bshigley@stanford.edu |  Android/mobile engineering, backend, full-sta
 Carlos ![alt](https://github.com/StanfordCS194/spr26-Team-20/blob/main/team_headshots/carlos.jpeg) | carloshz@stanford.edu | Microcontroller, firmware | Not strongly tied to opinions  | Everything | Does not do well in chaotic environments, Programming
 
 # Links
-* Slack: (waiting for channel to be created)
+* [Slack](https://stanford.enterprise.slack.com/archives/C0AS2956Q57)
+* [Printimate API Specification](https://docs.google.com/document/d/1G2P1x-9cWQk_NpCUS9uK9D9J5pl0eyDH9ReBhVQhZmI/edit?usp=sharing)
