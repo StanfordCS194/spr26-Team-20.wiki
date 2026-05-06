@@ -4,11 +4,11 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 
 # Objectives and Key Requirements
 ## Objective and Key Results
-|          | Details | Scores and Notes |
-| :------- | :------ | :------- |
-| O: TODO     |   |     |
-| KR1: TODO    |    |    |
-| KR2: TODO    |    |    |
+|          | Scores and Notes |
+| :------- |  :------- |
+| **O**: Help people feel physically connected to loved ones who are far away.     | **0.5 (On Track)** - we are progressing towards this as we develop our product.    |
+| **KR1:** Research target users and figure out their needs and desires    | **0.7 (Delviered)** - we were very satisfied with our user information from previous assignments.   |
+| **KR2:** Develop and release a product serving user needs    | **0.5 (On Track)** - this is in progress as we work on our project this quartrer     |
 
 ## Key Performance Indicators (KPIs)
 |          | Details | Scores and Notes |
