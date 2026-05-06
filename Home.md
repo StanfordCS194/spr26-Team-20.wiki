@@ -2,6 +2,21 @@ Welcome to the spr26-Team-20 wiki!
 
 Our project, **printimate**, will be a physical product that adds a real-world element to digital connections, by printing out messages in the real world.
 
+# Objectives and Key Requirements
+## Objective and Key Results
+|          | Details | Scores and Notes |
+| :------- | :------ | :------- |
+| O: TODO     |   |     |
+| KR1: TODO    |    |    |
+| KR2: TODO    |    |    |
+
+## Key Performance Indicators (KPIs)
+|          | Details | Scores and Notes |
+| :------- | :------ | :------- |
+| O: TODO     |   |     |
+| KR1: TODO    |    |    |
+| KR2: TODO    |    |    |
+
 # Project Assignments
 * View our Customer Discovery Summary [here](https://docs.google.com/document/d/19q8xZSPzy4ln_wAYknHT_6mT19C0axjWCRGPi0Knc1g/edit?usp=sharing)
 * View our Product Requirements Document (PRD) [here](https://docs.google.com/document/d/1abcJ5cov9I65Eq6KA6SoiPtTqx5nRXXFQMGtPAG2Dus/edit?usp=sharing)
