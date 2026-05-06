@@ -7,15 +7,17 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 |          | Scores and Notes |
 | :------- |  :------- |
 | **O**: Help people feel physically connected to loved ones who are far away.     | **0.5 (On Track)** - we are progressing towards this as we develop our product.    |
-| **KR1:** Research target users and figure out their needs and desires    | **0.7 (Delviered)** - we were very satisfied with our user information from previous assignments.   |
-| **KR2:** Develop and release a product serving user needs    | **0.5 (On Track)** - this is in progress as we work on our project this quartrer     |
+| **KR1**: Research target users and figure out their needs and desires    | **0.7 (Delviered)** - we were very satisfied with our user information from previous assignments.   |
+| **KR2**: Develop and release a product serving user needs    | **0.5 (On Track)** - this is in progress as we work on our project this quartrer     |
 
 ## Key Performance Indicators (KPIs)
-|          | Details | Scores and Notes |
-| :------- | :------ | :------- |
-| O: TODO     |   |     |
-| KR1: TODO    |    |    |
-| KR2: TODO    |    |    |
+|          | Details |
+| :------- | :------ |
+| **KPI1**: Number of messages sent per day     | Tracked implicitly through our message database, data can be fetched and visualized with internal tools.  |
+| **KPI2**: Number of messages sent per app session | Tracked through our app client, with a "session" restarting whenever the user closes and re-opens the app.   |
+| **KPI3**: Percentage of users returning after the first week   | Tracked implicitly through our message database, data can be fetched and visualized with internal tools.   |
+| **KPI4**: Average number of friends per user | Tracked implicitly through the permissions table in our internal database.   |
+| **KPI5**: Average app session length  | Time from app open to close, tracked by the app. Will exclude any periods of 5+ minutes of inactivity.   |
 
 # Project Assignments
 * View our Customer Discovery Summary [here](https://docs.google.com/document/d/19q8xZSPzy4ln_wAYknHT_6mT19C0axjWCRGPi0Knc1g/edit?usp=sharing)
