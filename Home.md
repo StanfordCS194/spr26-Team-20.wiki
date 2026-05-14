@@ -22,7 +22,8 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 # Project Assignments
 * View our Customer Discovery Summary [here](https://docs.google.com/document/d/19q8xZSPzy4ln_wAYknHT_6mT19C0axjWCRGPi0Knc1g/edit?usp=sharing)
 * View our Product Requirements Document (PRD) [here](https://docs.google.com/document/d/1abcJ5cov9I65Eq6KA6SoiPtTqx5nRXXFQMGtPAG2Dus/edit?usp=sharing)
-**(PRD was last updated on 4/23 after the customer discovery survey)**
+* View our [Midpoint Work Review Document](https://docs.google.com/document/d/1bKwySyToyaBQ4ERHLwNySAGNSAgqd_4zPjRs4hTCgzg/edit?usp=sharing), containing our test plan and user feedback.
+**(PRD was last updated on 5/13 after the midpoint work review document)**
 
 # Team Logo
 <img src="https://github.com/StanfordCS194/spr26-Team-20/blob/main/logo.svg" width="300">
