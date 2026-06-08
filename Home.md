@@ -19,6 +19,9 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 | **KPI4**: Average number of friends per user | Tracked implicitly through the permissions table in our internal database.   |
 | **KPI5**: Average app session length  | Time from app open to close, tracked by the app. Will exclude any periods of 5+ minutes of inactivity.   |
 
+# Hardware Design
+Printimate is a hardware-meets-software project. View our hardware design files in the [hardware](../blob/main/hardware) folder.
+
 # Project Assignments
 * View our Customer Discovery Summary [here](https://docs.google.com/document/d/19q8xZSPzy4ln_wAYknHT_6mT19C0axjWCRGPi0Knc1g/edit?usp=sharing)
 * View our Product Requirements Document (PRD) [here](https://docs.google.com/document/d/1abcJ5cov9I65Eq6KA6SoiPtTqx5nRXXFQMGtPAG2Dus/edit?usp=sharing)
