@@ -19,6 +19,17 @@ Our project, **printimate**, will be a physical product that adds a real-world e
 | **KPI4**: Average number of friends per user | Tracked implicitly through the permissions table in our internal database.   |
 | **KPI5**: Average app session length  | Time from app open to close, tracked by the app. Will exclude any periods of 5+ minutes of inactivity.   |
 
+## KPI Measurements (Software Fair, June 10, 2026)
+These figures were pulled programmatically from our production Firebase/Firestore database (project `printimate-44033`) using a read-only script over the `firebase-admin` SDK, across the full project window (May 6 – Jun 11, 2026: 21 messages from 9 active senders, 21 registered users, 5 printers).
+
+| KPI | Measured Value |
+| :------- | :------- |
+| **KPI1**: Number of messages sent per day | 4.2 on active days (0.57 averaged across the full 37-day span) |
+| **KPI2**: Number of messages sent per app session | Not instrumented this quarter (no session data stored) |
+| **KPI3**: Percentage of users returning after the first week | n/a — eligible cohort too small (n=4) to be statistically meaningful |
+| **KPI4**: Average number of friends per user | 0.38 connections per user (0.10 friended + 0.29 owned) |
+| **KPI5**: Average app session length | Not instrumented this quarter (no session data stored) |
+
 # Hardware Design
 Printimate is a hardware-meets-software project. View our hardware design files in the [hardware](../blob/main/hardware) folder.
 
